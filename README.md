@@ -3,7 +3,7 @@
 
 
 
-An e-coomercw application stores information about the cars it sells as shown in the file inputs/Target_Data.xlsx.
+An e-commercw application stores information about the cars it sells as shown in the file inputs/Target_Data.xlsx.
 A supplier stores information about its cars in the format shown in inputs/supplier_car.json 
 
 The goal is to write a Spark Pipeline that transforms the supplier data so that it can be directly loaded into the target dataset without any changes. 
