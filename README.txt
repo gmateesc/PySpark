@@ -1,4 +1,45 @@
 
+## Problem statement
+
+
+
+A e-coomercw application stores information about the cars it sells as shown in the file.
+
+A supplier stores information about its cars in the format shown in supplier_car.json 
+
+
+The goal is to write a Spark Pipeline that transforms the supplier data so that it can be directly loaded into the target dataset without any changes. 
+
+
+
+The pipeline must include the steps below. 
+
+
+- Pre-processing:  load the supplier data into a dataset and transform the supplier data to achieve the same granularity as the target data. (Hint: how many rows per product do you have in the target data?) Be aware of character encodings when processing the data. 
+
+
+- Normalisation: 
+convert the pre-processed data to normalized data so that the attribute value 
+in the supplier to matches that of the target by harmonizing spelling, 
+language, units used, normalising “Yes” to 1 and “No” to 0.
+
+
+- Extraction: the following car features must be extracted from supplier attributes 
+  - The value of the supplier attribute “ConsumptionTotalText” into the attribute 
+   “extracted-value-ConsumptionTotalText” 
+
+  - The unit of the consumption from the supplier attribute “ConsumptionTotalText” into a
+    the attribute “extracted-unit-ConsumptionTotalText” 
+
+
+- Integration: transform the extracted supplier data into a new dataset with target data schema as follows
+  - keep the attributes mapped to the target schema 
+  - discard the attributes not mapped to the target schema 
+  - keep the number of records from the supplier data 
+
+
+## Description of the code
+
 The code consists of two Python scripts
 
   o src/01_analysis.py  - preliminary analysis
