@@ -32,7 +32,7 @@ The transformed supplier data that can be loaded into the target dataset without
 
 Coalesce the partitions with
 ```python
-df.coalesce(1).write.csv('supplier_car_processed.csv;)
+df.coalesce(1).write.csv('supplier_car_processed.csv')
 ```
 
 
