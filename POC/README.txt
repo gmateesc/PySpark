@@ -1,3 +1,3 @@
 
 
-POC/src
+Proof of concept
