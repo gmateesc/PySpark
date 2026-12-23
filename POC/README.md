@@ -30,5 +30,11 @@ The code consists of two Python scripts
 
 The transformed supplier data that can be loaded into the target dataset without any changes is under ETL_result/supplier_car.csv
 
+Coalesce the partitions with
+```python
+df.coalesce(1).write.csv('supplier_car_processed.csv;)
+```
+
+
 
 
