@@ -28,7 +28,7 @@ The code consists of two Python scripts
 
 ## End result
 
-The resulting CSV file is under outputs and a copy is under ETL_result
+The transformed supplier data that can be loaded into the target dataset without any changes is under ETL_result/supplier_car.csv
 
 
 
