@@ -35,6 +35,11 @@ Coalesce the partitions with
 df.coalesce(1).write.csv('supplier_car_processed.csv')
 ```
 
+## References
+
+- https://stackoverflow.com/questions/36574617/how-to-write-csv-file-into-one-file-by-pyspark
+- https://stackoverflow.com/questions/36162055/pyspark-spit-out-single-file-when-writing-instead-of-multiple-part-files
+
 
 
 
