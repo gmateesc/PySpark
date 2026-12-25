@@ -1,0 +1,6 @@
+# In Jupyter run: 
+#  pip install pyspark
+# or better
+#  pip install -r requirements.txt 
+#
+pyspark==3.5.3
